@@ -2,6 +2,26 @@
 
 All notable changes to this ontology are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning follows [Semver](https://semver.org/).
 
+## [0.9.0] — draft, not released
+
+The ontology explains which mechanics drive system behaviour; current settings and granular roles are looked up in the system. No class and no relationship changes.
+
+### Added
+- **Mechanics fields** on `Configuration`, `Decision` and `RicefwObject`: `influencingFactor`, `possibleOutcome`, `typicalSymptom`, `lookupLocation`, `authorizationCheck`, `processVariant`. All hold several values. The written formats of the last three are checked.
+- **One value or several is declared for every field.** Several: `sap:multiValued` in the schema. One: `sh:maxCount 1`, new ones in `shapes/cardinality.shacl.ttl`. `tests/test_field_cardinality.py` fails on an undeclared field; `docs/fields.md` gives the reasons.
+- `schema/base.jsonld` declares fields that were in use but not in the schema: `name`, `description`, `externalId`, `alias`, `altLabel`, `domain`, `functionalArea`, `product` (and `processLevel`, `bpmnType` in `schema/process.jsonld`).
+
+### Changed
+- `transactionCode` may hold several values (was at most one).
+- `scope` holds one organizational level per value; `grantsAuthorizations` holds one authorization object per value and no PFCG role names.
+- `volume`, `averageDuration` and `sapCompanyCode` are values of one organization and no longer filled in the reference twin.
+
+### Deprecated
+- `hasValue`. It stays readable until all areas are converted.
+
+### Compatibility
+- Existing instances load unchanged: the new one-value rules and the rules on existing content are warnings. Readers of `transactionCode`, `scope` and `grantsAuthorizations` must accept several values.
+
 ## [0.8.5] — 2026-06-06
 
 ### Added

@@ -6,8 +6,9 @@ For machine-readable definitions see `schema/*.jsonld`. For the full property li
 
 | Property | Domain | Range | Purpose |
 |---|---|---|---|
-| `sap:transactionCode` | `sap:Activity` | `xsd:string` | Canonical SAP T-code that executes the Activity (e.g., `VA01`). Constrained by `sh:pattern` to `^[A-Z][A-Z0-9_./-]+$`. |
+| `sap:transactionCode` | `sap:Activity` | `xsd:string` | SAP T-code that executes the Activity (e.g., `VA01`); several values when the same step runs in several transactions. Constrained by `sh:pattern` to `^[A-Z][A-Z0-9_./-]+$`. |
 | `sap:configurationTransaction` | `sap:Configuration` | `xsd:string` | Canonical SPRO/IMG transaction maintaining the Configuration (e.g., `VOV8`, `V/08`). Same regex as `transactionCode`. |
+| `sap:influencingFactor`, `sap:possibleOutcome`, `sap:typicalSymptom`, `sap:lookupLocation`, `sap:authorizationCheck`, `sap:processVariant` | `Configuration`, `Decision`, `RicefwObject` | `xsd:string` | How the rule drives the process and where its current value is found (v0.9.0). Which fields hold several values: [fields.md](fields.md). |
 | `sap:decisionRule` | `sap:Decision` | `xsd:string` | Branching rule expression (required as of v0.2.0). |
 
 ## Provenance properties (v0.4.0)

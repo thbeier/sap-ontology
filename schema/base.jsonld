@@ -1,0 +1,31 @@
+{
+  "@context": "../context/sap-ontology-context.jsonld",
+  "@graph": [
+    { "@id": "sap:multiValued", "@type": "owl:AnnotationProperty",
+      "rdfs:label": "Multi-valued",
+      "rdfs:comment": "Declares on a datatype property that one entry may hold several values. A field without it holds one value and carries sh:maxCount 1 in shapes/. Every field has exactly one of the two declarations; the tests fail otherwise. A class shape may still limit a several-valued field to one value for its class." },
+    { "@id": "sap:name", "@type": "owl:DatatypeProperty",
+      "rdfs:range": { "@id": "xsd:string" } },
+    { "@id": "sap:description", "@type": "owl:DatatypeProperty",
+      "rdfs:range": { "@id": "xsd:string" },
+      "rdfs:comment": "What the entry is and what it is for." },
+    { "@id": "sap:externalId", "@type": "owl:DatatypeProperty",
+      "rdfs:range": { "@id": "xsd:string" },
+      "rdfs:comment": "Identifier of the entry in an external system. Authoritative identity key." },
+    { "@id": "sap:alias", "@type": "owl:DatatypeProperty", "sap:multiValued": true,
+      "rdfs:range": { "@id": "xsd:string" },
+      "rdfs:comment": "Alternative name." },
+    { "@id": "sap:altLabel", "@type": "owl:DatatypeProperty", "sap:multiValued": true,
+      "rdfs:range": { "@id": "xsd:string" },
+      "rdfs:comment": "Alternative label." },
+    { "@id": "sap:domain", "@type": "owl:DatatypeProperty",
+      "rdfs:range": { "@id": "xsd:string" },
+      "rdfs:comment": "Business domain of a DataObject or Capability." },
+    { "@id": "sap:functionalArea", "@type": "owl:DatatypeProperty", "sap:multiValued": true,
+      "rdfs:range": { "@id": "xsd:string" },
+      "rdfs:comment": "Functional area an ApplicationComponent supports." },
+    { "@id": "sap:product", "@type": "owl:DatatypeProperty",
+      "rdfs:range": { "@id": "xsd:string" },
+      "rdfs:comment": "SAP product a component or building block belongs to." }
+  ]
+}

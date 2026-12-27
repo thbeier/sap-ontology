@@ -1,0 +1,302 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix sap:  <https://thbeier.github.io/sap-ontology/vocab#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# One value or several (v0.9.0). Every datatype property is declared once:
+#   several -> sap:multiValued true in schema/
+#   one     -> sh:maxCount 1, here or in the shape of its class
+# tests/test_field_cardinality.py fails on a field with neither or both.
+#
+# Severity is Warning: it declares the rule without blocking existing loads.
+# It becomes a Violation once the writer and the merge read the declaration.
+
+sap:AutomatedOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:automated ;
+    sh:property [ sh:path sap:automated ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "automated holds one value." ] .
+
+sap:AverageDurationOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:averageDuration ;
+    sh:property [ sh:path sap:averageDuration ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "averageDuration holds one value." ] .
+
+sap:BpmnTypeOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:bpmnType ;
+    sh:property [ sh:path sap:bpmnType ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "bpmnType holds one value." ] .
+
+sap:BusinessCriticalityOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:businessCriticality ;
+    sh:property [ sh:path sap:businessCriticality ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "businessCriticality holds one value." ] .
+
+sap:ClassificationOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:classification ;
+    sh:property [ sh:path sap:classification ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "classification holds one value." ] .
+
+sap:DecisionRuleOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:decisionRule ;
+    sh:property [ sh:path sap:decisionRule ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "decisionRule holds one value." ] .
+
+sap:DeploymentOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:deployment ;
+    sh:property [ sh:path sap:deployment ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "deployment holds one value." ] .
+
+sap:DescriptionOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:description ;
+    sh:property [ sh:path sap:description ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "description holds one value." ] .
+
+sap:DirectionOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:direction ;
+    sh:property [ sh:path sap:direction ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "direction holds one value." ] .
+
+sap:DisplayNameOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:displayName ;
+    sh:property [ sh:path sap:displayName ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "displayName holds one value." ] .
+
+sap:DomainOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:domain ;
+    sh:property [ sh:path sap:domain ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "domain holds one value." ] .
+
+sap:EmploymentStatusOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:employmentStatus ;
+    sh:property [ sh:path sap:employmentStatus ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "employmentStatus holds one value." ] .
+
+sap:EventTypeOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:eventType ;
+    sh:property [ sh:path sap:eventType ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "eventType holds one value." ] .
+
+sap:ExternalIdOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:externalId ;
+    sh:property [ sh:path sap:externalId ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "externalId holds one value." ] .
+
+sap:FrequencyOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:frequency ;
+    sh:property [ sh:path sap:frequency ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "frequency holds one value." ] .
+
+sap:FunctionalFitOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:functionalFit ;
+    sh:property [ sh:path sap:functionalFit ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "functionalFit holds one value." ] .
+
+sap:IsAutomatedOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:isAutomated ;
+    sh:property [ sh:path sap:isAutomated ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "isAutomated holds one value." ] .
+
+sap:LastExecutionResultOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:lastExecutionResult ;
+    sh:property [ sh:path sap:lastExecutionResult ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "lastExecutionResult holds one value." ] .
+
+sap:LastLoginOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:lastLogin ;
+    sh:property [ sh:path sap:lastLogin ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "lastLogin holds one value." ] .
+
+sap:LegalStatusOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:legalStatus ;
+    sh:property [ sh:path sap:legalStatus ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "legalStatus holds one value." ] .
+
+sap:MasterSystemOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:masterSystem ;
+    sh:property [ sh:path sap:masterSystem ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "masterSystem holds one value." ] .
+
+sap:MaturityLevelOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:maturityLevel ;
+    sh:property [ sh:path sap:maturityLevel ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "maturityLevel holds one value." ] .
+
+sap:MutabilityOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:mutability ;
+    sh:property [ sh:path sap:mutability ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "mutability holds one value." ] .
+
+sap:NameOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:name ;
+    sh:property [ sh:path sap:name ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "name holds one value." ] .
+
+sap:PriorityOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:priority ;
+    sh:property [ sh:path sap:priority ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "priority holds one value." ] .
+
+sap:ProcessLevelOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:processLevel ;
+    sh:property [ sh:path sap:processLevel ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "processLevel holds one value." ] .
+
+sap:ProductOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:product ;
+    sh:property [ sh:path sap:product ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "product holds one value." ] .
+
+sap:ProjectLinkOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:projectLink ;
+    sh:property [ sh:path sap:projectLink ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "projectLink holds one value." ] .
+
+sap:ReleaseStatusOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:releaseStatus ;
+    sh:property [ sh:path sap:releaseStatus ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "releaseStatus holds one value." ] .
+
+sap:ReportedAtOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:reportedAt ;
+    sh:property [ sh:path sap:reportedAt ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "reportedAt holds one value." ] .
+
+sap:RequestedByOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:requestedBy ;
+    sh:property [ sh:path sap:requestedBy ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "requestedBy holds one value." ] .
+
+sap:ResolvedAtOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:resolvedAt ;
+    sh:property [ sh:path sap:resolvedAt ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "resolvedAt holds one value." ] .
+
+sap:ResponsibilityLevelOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:responsibilityLevel ;
+    sh:property [ sh:path sap:responsibilityLevel ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "responsibilityLevel holds one value." ] .
+
+sap:SapCompanyCodeOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:sapCompanyCode ;
+    sh:property [ sh:path sap:sapCompanyCode ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "sapCompanyCode holds one value." ] .
+
+sap:SeverityOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:severity ;
+    sh:property [ sh:path sap:severity ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "severity holds one value." ] .
+
+sap:SourceOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:source ;
+    sh:property [ sh:path sap:source ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "source holds one value." ] .
+
+sap:SourceSystemRefOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:sourceSystemRef ;
+    sh:property [ sh:path sap:sourceSystemRef ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "sourceSystemRef holds one value." ] .
+
+sap:StatusOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:status ;
+    sh:property [ sh:path sap:status ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "status holds one value." ] .
+
+sap:TechnicalFitOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:technicalFit ;
+    sh:property [ sh:path sap:technicalFit ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "technicalFit holds one value." ] .
+
+sap:TestTypeOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:testType ;
+    sh:property [ sh:path sap:testType ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "testType holds one value." ] .
+
+sap:TicketIdOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:ticketId ;
+    sh:property [ sh:path sap:ticketId ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "ticketId holds one value." ] .
+
+sap:TierOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:tier ;
+    sh:property [ sh:path sap:tier ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "tier holds one value." ] .
+
+sap:TitleOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:title ;
+    sh:property [ sh:path sap:title ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "title holds one value." ] .
+
+sap:TransportIdOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:transportId ;
+    sh:property [ sh:path sap:transportId ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "transportId holds one value." ] .
+
+sap:TypeOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:type ;
+    sh:property [ sh:path sap:type ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "type holds one value." ] .
+
+sap:UserIdOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:userId ;
+    sh:property [ sh:path sap:userId ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "userId holds one value." ] .
+
+sap:ValidUntilOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:validUntil ;
+    sh:property [ sh:path sap:validUntil ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "validUntil holds one value." ] .
+
+sap:VendorOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:vendor ;
+    sh:property [ sh:path sap:vendor ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "vendor holds one value." ] .
+
+sap:VersionOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:version ;
+    sh:property [ sh:path sap:version ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "version holds one value." ] .
+
+sap:VolumeOneValueShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:volume ;
+    sh:property [ sh:path sap:volume ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "volume holds one value." ] .
+
+# Written formats, so that a later system lookup can read the values.
+
+sap:LookupLocationFormatShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:lookupLocation ;
+    sh:property [ sh:path sap:lookupLocation ; sh:datatype xsd:string ;
+        sh:pattern "^[A-Za-z/][A-Za-z0-9_/]*(: [A-Za-z0-9_/]+(, [A-Za-z0-9_/]+)*)?$" ;
+        sh:message "lookupLocation is written as 'TABLE: FIELD, FIELD', one table or view per value." ] .
+
+sap:ProcessVariantFormatShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:processVariant ;
+    sh:property [ sh:path sap:processVariant ; sh:datatype xsd:string ;
+        sh:pattern "^[^ :;]{1,20}: [^ ].*$" ;
+        sh:message "processVariant is written as 'CODE: effect', one code per value." ] .
+
+sap:AuthorizationCheckFormatShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:authorizationCheck ;
+    sh:property [ sh:path sap:authorizationCheck ; sh:datatype xsd:string ;
+        sh:pattern "^[A-Z/][A-Z0-9_/]{1,9}$" ;
+        sh:not [ sh:pattern "^SAP_" ] ;
+        sh:message "authorizationCheck names one authorization object (at most 10 characters), never a PFCG role." ] .
+
+# Advisory until the existing content is converted.
+
+sap:GrantsAuthorizationsFormatShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:grantsAuthorizations ;
+    sh:property [ sh:path sap:grantsAuthorizations ; sh:severity sh:Warning ;
+        sh:pattern "^[A-Z/][A-Z0-9_/]{1,9}$" ;
+        sh:not [ sh:pattern "^SAP_" ] ;
+        sh:message "grantsAuthorizations names one authorization object per value, never a PFCG role." ] .
+
+sap:ConfigurationTransactionSpecificShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:configurationTransaction ;
+    sh:property [ sh:path sap:configurationTransaction ; sh:severity sh:Warning ;
+        sh:not [ sh:hasValue "SPRO" ] ;
+        sh:message "'SPRO' alone names no setting; give the maintenance transaction or leave the field empty." ] .
+
+sap:HasValueRetiredShape a sh:NodeShape ;
+    sh:targetSubjectsOf sap:hasValue ;
+    sh:property [ sh:path sap:hasValue ; sh:maxCount 0 ; sh:severity sh:Warning ;
+        sh:message "hasValue is retired; use processVariant or possibleOutcome, and lookupLocation for the current value." ] .

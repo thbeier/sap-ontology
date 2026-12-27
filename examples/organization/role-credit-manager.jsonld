@@ -4,7 +4,7 @@
   "@type": ["sap:Role", "sap:DomainInstance"],
   "sap:name": "Credit Manager",
   "sap:responsibilityLevel": "L2",
-  "sap:grantsAuthorizations": "FD32-change, VKM1-release",
+  "sap:grantsAuthorizations": ["F_KNKA_KKB", "V_VBUK_FRE"],
   "sap:inScenario": { "@id": "sap:scenario-as-is" },
   "sap:hasProvenance": { "@id": "sap:prov-signavio-etl-001" }
 }

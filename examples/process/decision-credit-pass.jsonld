@@ -4,6 +4,14 @@
   "@type": ["sap:Decision", "sap:DomainInstance"],
   "sap:name": "Credit Pass / Fail",
   "sap:decisionRule": "customer.creditExposure + order.netValue <= customer.creditLimit",
+  "influencingFactor": ["credit exposure", "credit limit", "risk category"],
+  "possibleOutcome": [
+    "passed: the order can be confirmed and delivered",
+    "blocked: no delivery until a credit manager releases the order"
+  ],
+  "typicalSymptom": ["The order is saved, but a delivery cannot be created"],
+  "lookupLocation": ["VBAK: CMGST"],
+  "authorizationCheck": ["V_VBUK_FRE"],
   "routesTo": [{ "@id": "sap:activity-confirm-order" }],
   "sap:inScenario": { "@id": "sap:scenario-as-is" },
   "sap:hasProvenance": { "@id": "sap:prov-signavio-etl-001" }

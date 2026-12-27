@@ -98,6 +98,13 @@
 
     "ricefwType":        { "@id": "sap:ricefwType",        "@type": "xsd:string" },
     "objectId":          { "@id": "sap:objectId",          "@type": "xsd:string" },
-    "enhances":          { "@id": "sap:enhances",          "@type": "@id" }
+    "enhances":          { "@id": "sap:enhances",          "@type": "@id" },
+
+    "influencingFactor": { "@id": "sap:influencingFactor", "@type": "xsd:string", "@container": "@set" },
+    "possibleOutcome": { "@id": "sap:possibleOutcome", "@type": "xsd:string", "@container": "@set" },
+    "typicalSymptom": { "@id": "sap:typicalSymptom", "@type": "xsd:string", "@container": "@set" },
+    "lookupLocation": { "@id": "sap:lookupLocation", "@type": "xsd:string", "@container": "@set" },
+    "authorizationCheck": { "@id": "sap:authorizationCheck", "@type": "xsd:string", "@container": "@set" },
+    "processVariant": { "@id": "sap:processVariant", "@type": "xsd:string", "@container": "@set" }
   }
 }
